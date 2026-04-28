@@ -1,19 +1,14 @@
-RitaAIP
+# Alpha Innovation Partners - Recruitment Campaign Q2 2026
 
-Recruiting for AIP
+## Overview
+This repository contains the strategy and assets for the Alpha Innovation Partners (AIP) recruitment campaign. Our objective is to onboard at least 10 qualified associates in the 2nd Quarter of 2026.
 
-Searching for a better way is the core human trait. Some people are happy with their careers, but wonder "Could it be better?" Others are really in a tough spot. They are not happy with the work they are doing- but lack the financial resource to make a change. The remain stuck. One year, and the next, etc. We all want to try something different. My colleagues and I at FFL all started part-time. 5 hours a week to find out if FFL is a place we can plant our flag—while keeping our flag waving at our current job.
+## Mission
+At Alpha Innovation Partners, we serve as Financial Fiduciaries, helping business owners and senior professionals design coordinated, tax-aware strategies. We are moving beyond the traditional models to provide clarity and holistic financial guidance.
 
----
+## Goal: Q2 2026 Onboarding
+We are seeking "Qualified Associates"—individuals with the drive and ability to create a viable income in the financial services industry while upholding the highest fiduciary standards.
 
-## 📋 Quick Outreach Template
-*Use this snippet to reach out to potential candidates. Click the copy icon in the top right of the code block to copy.*
-
-```text
-Hi [Name],
-
-I saw your profile and was impressed by your background. My colleagues and I at FFL started part-time to see if this was the right place for us while keeping our current roles. If you're looking for a change or wondering if there's a better way, I'd love to share my experience with you.
-
-Best,
-[Your Name]
-```
+## Project Structure
+- `strategy/`: Recruitment strategies and onboarding criteria.
+- `assets/`: Outreach templates and campaign content.
